@@ -29,6 +29,6 @@ I built an event networking platform from the ground up, including attendee matc
 
 **[Roadvant](https://github.com/JokelinoDevelop/roadvant-portfolio)** · Freight dispatch on the web and offline-capable tracking for drivers.
 
-**[LifeStash](https://github.com/JokelinoDevelop/life-stash)** · A household dashboard for car maintenance, invoices and fitness. [Architecture ↗]
+**[LifeStash](https://github.com/JokelinoDevelop/life-stash)** · A household dashboard for car maintenance, invoices and fitness.
 
 <a href="https://www.linkedin.com/in/jovan-veljanoski-6b7310211/"><img src="assets/linkedin.svg" width="192" alt="Connect on LinkedIn"></a>
