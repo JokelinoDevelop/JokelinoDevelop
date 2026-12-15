@@ -7,23 +7,60 @@
 
 I’m Jovan, a full-stack engineer based in Ohrid, North Macedonia. Since 2024, I’ve worked on web and mobile products for finance, events and sports coaching.
 
-I built an event networking platform from the ground up, including attendee matching, backend APIs, mobile app and admin dashboard. I’ve also migrated legacy applications, automated iOS and Android releases and managed production infrastructure.
+I enjoy building products end to end, from designing interfaces and backend systems to shipping and maintaining applications in production. Most of my professional work lives in private repositories.
 
 ### Technologies I work with
 
-<!-- Technology marks from Simple Icons, https://simpleicons.org -->
+<!-- Logos from Devicon (assets/devicon-LICENSE.txt) and Simple Icons (CC0). -->
 
-<img src="assets/react.svg" align="absmiddle" width="19" alt=""> &nbsp; **Frontend** · TypeScript, React, Next.js, TanStack, Tailwind CSS
-
-<img src="assets/nestjs.svg" align="absmiddle" width="19" alt=""> &nbsp; **Backend** · Node.js, NestJS, Hono, REST APIs
-
-<img src="assets/expo.svg" align="absmiddle" width="19" alt=""> &nbsp; **Mobile** · React Native, Expo, Flutter, Capacitor
-
-<img src="assets/postgresql.svg" align="absmiddle" width="19" alt=""> &nbsp; **Data** · PostgreSQL, MongoDB, Redis, Prisma, Drizzle
-
-<img src="assets/docker.svg" align="absmiddle" width="19" alt=""> &nbsp; **Infrastructure** · AWS, Docker, Linux, Firebase, Cloudflare Workers
-
-<img src="assets/gitlab.svg" align="absmiddle" width="19" alt=""> &nbsp; **CI/CD & testing** · GitLab CI/CD, GitHub Actions, Fastlane, Vitest, Playwright
+<table>
+  <tr>
+    <td align="center" width="400"><p><strong>Frontend</strong></p>
+      <img src="assets/typescript.svg" width="22" height="22" alt="TypeScript" title="TypeScript">
+      <img src="assets/react.svg" width="22" height="22" alt="React" title="React">
+      <img src="assets/nextjs.svg" width="22" height="22" alt="Next.js" title="Next.js">
+      <img src="assets/tanstack.svg" width="22" height="22" alt="TanStack" title="TanStack">
+      <img src="assets/tailwindcss.svg" width="22" height="22" alt="Tailwind CSS" title="Tailwind CSS">
+    </td>
+    <td align="center" width="400"><p><strong>Backend</strong></p>
+      <img src="assets/nodejs.svg" width="22" height="22" alt="Node.js" title="Node.js">
+      <img src="assets/nestjs.svg" width="22" height="22" alt="NestJS" title="NestJS">
+      <img src="assets/hono.svg" width="22" height="22" alt="Hono" title="Hono">
+      <img src="assets/openapiinitiative.svg" width="22" height="22" alt="REST APIs (OpenAPI)" title="REST APIs (OpenAPI)">
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="400"><p><strong>Mobile</strong></p>
+      <img src="assets/reactnative.svg" width="22" height="22" alt="React Native" title="React Native">
+      <img src="assets/expo.svg" width="22" height="22" alt="Expo" title="Expo">
+      <img src="assets/flutter.svg" width="22" height="22" alt="Flutter" title="Flutter">
+      <img src="assets/capacitor.svg" width="22" height="22" alt="Capacitor" title="Capacitor">
+    </td>
+    <td align="center" width="400"><p><strong>Data</strong></p>
+      <img src="assets/postgresql.svg" width="22" height="22" alt="PostgreSQL" title="PostgreSQL">
+      <img src="assets/mongodb.svg" width="22" height="22" alt="MongoDB" title="MongoDB">
+      <img src="assets/redis.svg" width="22" height="22" alt="Redis" title="Redis">
+      <img src="assets/prisma.svg" width="22" height="22" alt="Prisma" title="Prisma">
+      <img src="assets/drizzle.svg" width="22" height="22" alt="Drizzle" title="Drizzle">
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="400"><p><strong>Infrastructure</strong></p>
+      <img src="assets/amazonwebservices.svg" width="22" height="22" alt="AWS" title="AWS">
+      <img src="assets/docker.svg" width="22" height="22" alt="Docker" title="Docker">
+      <img src="assets/linux.svg" width="22" height="22" alt="Linux" title="Linux">
+      <img src="assets/firebase.svg" width="22" height="22" alt="Firebase" title="Firebase">
+      <img src="assets/cloudflareworkers.svg" width="22" height="22" alt="Cloudflare Workers" title="Cloudflare Workers">
+    </td>
+    <td align="center" width="400"><p><strong>CI/CD&nbsp;&amp;&nbsp;testing</strong></p>
+      <img src="assets/gitlab.svg" width="22" height="22" alt="GitLab CI/CD" title="GitLab CI/CD">
+      <img src="assets/githubactions.svg" width="22" height="22" alt="GitHub Actions" title="GitHub Actions">
+      <img src="assets/fastlane.svg" width="22" height="22" alt="Fastlane" title="Fastlane">
+      <img src="assets/vitest.svg" width="22" height="22" alt="Vitest" title="Vitest">
+      <img src="assets/playwright.svg" width="22" height="22" alt="Playwright" title="Playwright">
+    </td>
+  </tr>
+</table>
 
 ### Personal projects
 
