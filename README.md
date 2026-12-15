@@ -1,5 +1,7 @@
 <p>
 <picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/ohrid-dark-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/ohrid-light-still.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/ohrid-dark.svg">
   <img src="assets/ohrid-light.svg" width="100%" alt="Jovan Veljanoski — Full-stack software engineer">
 </picture>
