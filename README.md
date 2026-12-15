@@ -9,67 +9,77 @@
 
 I’m Jovan, a full-stack software engineer based in Ohrid, North Macedonia. Since 2024, I’ve been building web and mobile applications across a wide range of industries, including finance, logistics, events and sports technology.
 
-I enjoy building products end to end, from designing interfaces and backend systems to shipping and maintaining applications in production.
+I enjoy owning a feature from the first sketch to the production release. That usually means working on the interface, the API and the data behind both.
 
 ### Technologies I work with
 
 <!-- Logos from Devicon (assets/devicon-LICENSE.txt) and Simple Icons (CC0). -->
 
-<table>
-  <tr>
-    <td align="center" width="400"><p><strong>Frontend</strong></p>
-      <img src="assets/typescript.svg" width="22" height="22" alt="TypeScript" title="TypeScript">
-      <img src="assets/react.svg" width="22" height="22" alt="React" title="React">
-      <img src="assets/nextjs.svg" width="22" height="22" alt="Next.js" title="Next.js">
-      <img src="assets/tanstack.svg" width="22" height="22" alt="TanStack" title="TanStack">
-      <img src="assets/tailwindcss.svg" width="22" height="22" alt="Tailwind CSS" title="Tailwind CSS">
-    </td>
-    <td align="center" width="400"><p><strong>Backend</strong></p>
-      <img src="assets/nodejs.svg" width="22" height="22" alt="Node.js" title="Node.js">
-      <img src="assets/nestjs.svg" width="22" height="22" alt="NestJS" title="NestJS">
-      <img src="assets/hono.svg" width="22" height="22" alt="Hono" title="Hono">
-      <img src="assets/openapiinitiative.svg" width="22" height="22" alt="REST APIs (OpenAPI)" title="REST APIs (OpenAPI)">
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="400"><p><strong>Mobile</strong></p>
-      <img src="assets/reactnative.svg" width="22" height="22" alt="React Native" title="React Native">
-      <img src="assets/expo.svg" width="22" height="22" alt="Expo" title="Expo">
-      <img src="assets/flutter.svg" width="22" height="22" alt="Flutter" title="Flutter">
-      <img src="assets/capacitor.svg" width="22" height="22" alt="Capacitor" title="Capacitor">
-    </td>
-    <td align="center" width="400"><p><strong>Data</strong></p>
-      <img src="assets/postgresql.svg" width="22" height="22" alt="PostgreSQL" title="PostgreSQL">
-      <img src="assets/mongodb.svg" width="22" height="22" alt="MongoDB" title="MongoDB">
-      <img src="assets/redis.svg" width="22" height="22" alt="Redis" title="Redis">
-      <img src="assets/prisma.svg" width="22" height="22" alt="Prisma" title="Prisma">
-      <img src="assets/drizzle.svg" width="22" height="22" alt="Drizzle" title="Drizzle">
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="400"><p><strong>Infrastructure</strong></p>
-      <img src="assets/amazonwebservices.svg" width="22" height="22" alt="AWS" title="AWS">
-      <img src="assets/docker.svg" width="22" height="22" alt="Docker" title="Docker">
-      <img src="assets/linux.svg" width="22" height="22" alt="Linux" title="Linux">
-      <img src="assets/firebase.svg" width="22" height="22" alt="Firebase" title="Firebase">
-      <img src="assets/cloudflareworkers.svg" width="22" height="22" alt="Cloudflare Workers" title="Cloudflare Workers">
-    </td>
-    <td align="center" width="400"><p><strong>CI/CD&nbsp;&amp;&nbsp;testing</strong></p>
-      <img src="assets/gitlab.svg" width="22" height="22" alt="GitLab CI/CD" title="GitLab CI/CD">
-      <img src="assets/githubactions.svg" width="22" height="22" alt="GitHub Actions" title="GitHub Actions">
-      <img src="assets/fastlane.svg" width="22" height="22" alt="Fastlane" title="Fastlane">
-      <img src="assets/vitest.svg" width="22" height="22" alt="Vitest" title="Vitest">
-      <img src="assets/playwright.svg" width="22" height="22" alt="Playwright" title="Playwright">
-    </td>
-  </tr>
-</table>
+<p>
+  <img align="absmiddle" src="assets/group-frontend.svg" width="120" alt="Frontend"> &nbsp;
+  <img src="assets/typescript.svg" align="absmiddle" width="28" height="28" alt="TypeScript" title="TypeScript">
+  <img src="assets/react.svg" align="absmiddle" width="28" height="28" alt="React" title="React">
+  <img src="assets/nextjs.svg" align="absmiddle" width="28" height="28" alt="Next.js" title="Next.js">
+  <img src="assets/tanstack.svg" align="absmiddle" width="28" height="28" alt="TanStack" title="TanStack">
+  <img src="assets/tailwindcss.svg" align="absmiddle" width="28" height="28" alt="Tailwind CSS" title="Tailwind CSS">
+</p>
+
+<p>
+  <img align="absmiddle" src="assets/group-backend.svg" width="120" alt="Backend"> &nbsp;
+  <img src="assets/nodejs.svg" align="absmiddle" width="28" height="28" alt="Node.js" title="Node.js">
+  <img src="assets/nestjs.svg" align="absmiddle" width="28" height="28" alt="NestJS" title="NestJS">
+  <img src="assets/hono.svg" align="absmiddle" width="28" height="28" alt="Hono" title="Hono">
+  <img src="assets/openapiinitiative.svg" align="absmiddle" width="28" height="28" alt="REST APIs (OpenAPI)" title="REST APIs (OpenAPI)">
+</p>
+
+<p>
+  <img align="absmiddle" src="assets/group-mobile.svg" width="120" alt="Mobile"> &nbsp;
+  <img src="assets/reactnative.svg" align="absmiddle" width="28" height="28" alt="React Native" title="React Native">
+  <img src="assets/expo.svg" align="absmiddle" width="28" height="28" alt="Expo" title="Expo">
+  <img src="assets/flutter.svg" align="absmiddle" width="28" height="28" alt="Flutter" title="Flutter">
+  <img src="assets/capacitor.svg" align="absmiddle" width="28" height="28" alt="Capacitor" title="Capacitor">
+</p>
+
+<p>
+  <img align="absmiddle" src="assets/group-data.svg" width="120" alt="Data"> &nbsp;
+  <img src="assets/postgresql.svg" align="absmiddle" width="28" height="28" alt="PostgreSQL" title="PostgreSQL">
+  <img src="assets/mongodb.svg" align="absmiddle" width="28" height="28" alt="MongoDB" title="MongoDB">
+  <img src="assets/redis.svg" align="absmiddle" width="28" height="28" alt="Redis" title="Redis">
+  <img src="assets/prisma.svg" align="absmiddle" width="28" height="28" alt="Prisma" title="Prisma">
+  <img src="assets/drizzle.svg" align="absmiddle" width="28" height="28" alt="Drizzle" title="Drizzle">
+</p>
+
+<p>
+  <img align="absmiddle" src="assets/group-infrastructure.svg" width="120" alt="Infrastructure"> &nbsp;
+  <img src="assets/amazonwebservices.svg" align="absmiddle" width="28" height="28" alt="AWS" title="AWS">
+  <img src="assets/docker.svg" align="absmiddle" width="28" height="28" alt="Docker" title="Docker">
+  <img src="assets/linux.svg" align="absmiddle" width="28" height="28" alt="Linux" title="Linux">
+  <img src="assets/firebase.svg" align="absmiddle" width="28" height="28" alt="Firebase" title="Firebase">
+  <img src="assets/cloudflareworkers.svg" align="absmiddle" width="28" height="28" alt="Cloudflare Workers" title="Cloudflare Workers">
+</p>
+
+<p>
+  <img align="absmiddle" src="assets/group-ci.svg" width="120" alt="CI/CD&nbsp;&amp;&nbsp;testing"> &nbsp;
+  <img src="assets/gitlab.svg" align="absmiddle" width="28" height="28" alt="GitLab CI/CD" title="GitLab CI/CD">
+  <img src="assets/githubactions.svg" align="absmiddle" width="28" height="28" alt="GitHub Actions" title="GitHub Actions">
+  <img src="assets/fastlane.svg" align="absmiddle" width="28" height="28" alt="Fastlane" title="Fastlane">
+  <img src="assets/vitest.svg" align="absmiddle" width="28" height="28" alt="Vitest" title="Vitest">
+  <img src="assets/playwright.svg" align="absmiddle" width="28" height="28" alt="Playwright" title="Playwright">
+</p>
 
 ### Personal projects
 
 Most of my professional work is private. These are two projects I’ve built on my own time.
 
-**[Roadvant](https://github.com/JokelinoDevelop/roadvant-portfolio)** · Freight dispatch on the web and offline-capable tracking for drivers.
-
-**[LifeStash](https://github.com/JokelinoDevelop/life-stash)** · A household dashboard for car maintenance, invoices and fitness.
+<p align="center">
+  <a href="https://github.com/JokelinoDevelop/roadvant-portfolio"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/roadvant-dark.svg">
+    <img src="assets/roadvant-light.svg" width="364" alt="Roadvant — A dispatch board for freight brokers and a driver app that keeps tracking offline. React · NestJS · React Native · PostgreSQL. View repository.">
+  </picture></a>
+  <a href="https://github.com/JokelinoDevelop/life-stash"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/lifestash-dark.svg">
+    <img src="assets/lifestash-light.svg" width="364" alt="LifeStash — A household dashboard for vehicle maintenance, finances and fitness, with reminders built in. React · TypeScript · Hono · Cloudflare. View repository.">
+  </picture></a>
+</p>
 
 <a href="https://www.linkedin.com/in/jovan-veljanoski-6b7310211/"><img src="assets/linkedin.svg" width="192" alt="Connect on LinkedIn"></a>
