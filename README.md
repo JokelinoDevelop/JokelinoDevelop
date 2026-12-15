@@ -69,7 +69,7 @@ I enjoy owning a feature from the first sketch to the production release. That u
 
 ### Personal projects
 
-Most of my professional work is private. These are two projects I’ve built on my own time.
+Most of my professional work is private. These are two projects I’ve built on my own in my free time.
 
 <p align="center">
   <a href="https://github.com/JokelinoDevelop/roadvant-portfolio"><picture>
