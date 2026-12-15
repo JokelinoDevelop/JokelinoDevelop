@@ -7,7 +7,7 @@
 </picture>
 </p>
 
-I’m Jovan, a full-stack engineer based in Ohrid, North Macedonia. Since 2024, I’ve worked on web and mobile products for finance, events and sports coaching.
+I’m Jovan, a full-stack software engineer based in Ohrid, North Macedonia. Since 2024, I’ve been building web and mobile applications across a wide range of industries, including finance, logistics, events and sports technology.
 
 I enjoy building products end to end, from designing interfaces and backend systems to shipping and maintaining applications in production.
 
