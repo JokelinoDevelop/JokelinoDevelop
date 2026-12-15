@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="384" height="408" viewBox="0 0 384 408">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="396" height="420" viewBox="-6 -6 396 420">
 <title>Roadvant — View repository</title>
 <desc>A dispatch board for freight brokers and a driver app that keeps tracking offline. React · NestJS · React Native · PostgreSQL</desc>
 <defs><clipPath id="screen"><rect x="16" y="16" width="352" height="220" rx="7"/></clipPath></defs>
