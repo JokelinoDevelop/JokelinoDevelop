@@ -7,7 +7,7 @@
 
 I’m Jovan, a full-stack engineer based in Ohrid, North Macedonia. Since 2024, I’ve worked on web and mobile products for finance, events and sports coaching.
 
-I enjoy building products end to end, from designing interfaces and backend systems to shipping and maintaining applications in production. Most of my professional work lives in private repositories.
+I enjoy building products end to end, from designing interfaces and backend systems to shipping and maintaining applications in production.
 
 ### Technologies I work with
 
@@ -63,6 +63,8 @@ I enjoy building products end to end, from designing interfaces and backend syst
 </table>
 
 ### Personal projects
+
+Most of my professional work is private. These are two projects I’ve built on my own time.
 
 **[Roadvant](https://github.com/JokelinoDevelop/roadvant-portfolio)** · Freight dispatch on the web and offline-capable tracking for drivers.
 
