@@ -1,23 +1,32 @@
-# Jovan Veljanoski
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ohrid-dark.svg">
+  <img src="assets/ohrid-light.svg" width="100%" alt="Jovan Veljanoski — Full-stack software engineer">
+</picture>
+</p>
 
-I’m a full-stack software engineer based in Ohrid, North Macedonia. I build web and mobile apps with TypeScript, React, React Native and NestJS.
+I’m a computer science graduate based in Ohrid, North Macedonia. I build web and mobile apps in TypeScript, from the screens people use to the APIs and databases behind them.
 
-I like working on problems where the software has to keep up with a change of plans. What happens when a driver loses signal halfway through a delivery? When should a car need its next service if the last one was early?
+I like to design for the moments when a connection drops or a request arrives twice. I use **typed APIs and automated tests** to make those decisions clear to the next developer who changes the code.
 
-## [Roadvant](https://github.com/JokelinoDevelop/roadvant-portfolio) · Freight dispatch and tracking
+### My toolkit
 
-I built a dispatch board for brokers and a mobile app for drivers. They share a typed API backed by PostgreSQL and PostGIS.
+<!-- Technology marks from Simple Icons, https://simpleicons.org -->
 
-The driver app queues location updates in SQLite when connectivity drops. When it reconnects, it sends pending tracking stops first so a driver can end a session without waiting for every location point to upload.
+<img src="assets/react.svg" align="absmiddle" width="19" alt=""> &nbsp; **Frontend** · React, TypeScript, TanStack, Tailwind CSS
 
-[Architecture diagrams](https://github.com/JokelinoDevelop/roadvant-portfolio/blob/main/docs/engineering/architecture.md) · [Mobile sync tests](https://github.com/JokelinoDevelop/roadvant-portfolio/blob/main/apps/mobile/src/features/driver/tracking/tracking-sync.test.ts)
+<img src="assets/nestjs.svg" align="absmiddle" width="19" alt=""> &nbsp; **Backend** · Node.js, NestJS, Hono, Zod, OpenAPI
 
-## [LifeStash](https://github.com/JokelinoDevelop/life-stash) · Household dashboard
+<img src="assets/expo.svg" align="absmiddle" width="19" alt=""> &nbsp; **Mobile** · React Native, Expo, SQLite
 
-I built a React PWA that brings vehicle maintenance, invoices and fitness into one daily view. A Hono API runs on Cloudflare Workers with D1 for storage.
+<img src="assets/postgresql.svg" align="absmiddle" width="19" alt=""> &nbsp; **Data** · PostgreSQL, PostGIS, Redis, Drizzle ORM
 
-A service reminder can depend on time or mileage, whichever comes first. Once the work is done, the next interval starts from the actual service date and odometer reading.
+<img src="assets/cloudflare.svg" align="absmiddle" width="19" alt=""> &nbsp; **Infrastructure** · Cloudflare Workers, Docker, GitHub Actions
 
-[Reminder logic](https://github.com/JokelinoDevelop/life-stash/blob/main/src/shared/domain/reminders.ts) · [Boundary cases](https://github.com/JokelinoDevelop/life-stash/blob/main/src/shared/domain/reminders.test.ts)
+### Selected work
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/jovan-veljanoski-6b7310211/)
+**[Roadvant](https://github.com/JokelinoDevelop/roadvant-portfolio)** · Freight dispatch on the web and offline-capable tracking for drivers. [Architecture ↗](https://github.com/JokelinoDevelop/roadvant-portfolio/blob/main/docs/engineering/architecture.md)
+
+**[LifeStash](https://github.com/JokelinoDevelop/life-stash)** · A household dashboard for car maintenance, invoices and fitness. [Reminder logic ↗](https://github.com/JokelinoDevelop/life-stash/blob/main/src/shared/domain/reminders.ts)
+
+<a href="https://www.linkedin.com/in/jovan-veljanoski-6b7310211/"><img src="assets/linkedin.svg" width="192" alt="Connect on LinkedIn"></a>

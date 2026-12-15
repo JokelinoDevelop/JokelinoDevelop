@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 202 40" width="202" height="40">
+  <title>Connect on LinkedIn</title>
+  <rect width="202" height="40" rx="8" fill="#1264a3"/>
+  <text x="16" y="25" fill="white" font-family="Arial, sans-serif" font-weight="bold" font-size="15">Connect on LinkedIn</text>
+  <path fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M174 25l10-10m-10 0h10v10"/>
+</svg>
