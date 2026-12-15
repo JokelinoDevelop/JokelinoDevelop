@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="408" height="428" viewBox="-12 -10 408 428">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="396" height="408" viewBox="-12 0 396 408">
 <title>LifeStash — View repository</title>
 <desc>A household dashboard for vehicle maintenance, finances and fitness, with reminders built in. React · TypeScript · Hono · Cloudflare</desc>
 <defs><clipPath id="screen"><rect x="16" y="16" width="352" height="220" rx="7"/></clipPath></defs>

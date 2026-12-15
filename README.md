@@ -73,14 +73,14 @@ Most of my professional work is private. These are two projects I’ve built on 
 
 <p align="center">
   <a href="https://github.com/JokelinoDevelop/roadvant-portfolio"><picture>
-    <source media="(max-width: 999px) and (prefers-color-scheme: dark)" srcset="assets/roadvant-card-dark.svg" width="440">
-    <source media="(max-width: 999px)" srcset="assets/roadvant-card-light.svg" width="440">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/roadvant-card-dark.svg" width="50%">
-    <img src="assets/roadvant-card-light.svg" width="50%" alt="Roadvant — A dispatch board for freight brokers and a driver app that keeps tracking offline. React · NestJS · React Native · PostgreSQL. View repository."></picture></a>&#8203;<a href="https://github.com/JokelinoDevelop/life-stash"><picture>
-    <source media="(max-width: 999px) and (prefers-color-scheme: dark)" srcset="assets/lifestash-card-dark.svg" width="440">
-    <source media="(max-width: 999px)" srcset="assets/lifestash-card-light.svg" width="440">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/lifestash-card-dark.svg" width="50%">
-    <img src="assets/lifestash-card-light.svg" width="50%" alt="LifeStash — A household dashboard for vehicle maintenance, finances and fitness, with reminders built in. React · TypeScript · Hono · Cloudflare. View repository."></picture></a>
+    <source media="(max-width: 639px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 999px) and (prefers-color-scheme: dark)" srcset="assets/roadvant-stack-dark.svg" width="100%">
+    <source media="(max-width: 639px), (min-width: 768px) and (max-width: 999px)" srcset="assets/roadvant-stack-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/roadvant-row-dark.svg" width="50%">
+    <img src="assets/roadvant-row-light.svg" width="50%" alt="Roadvant — A dispatch board for freight brokers and a driver app that keeps tracking offline. React · NestJS · React Native · PostgreSQL. View repository."></picture></a>&#8203;<a href="https://github.com/JokelinoDevelop/life-stash"><picture>
+    <source media="(max-width: 639px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 999px) and (prefers-color-scheme: dark)" srcset="assets/lifestash-stack-dark.svg" width="100%">
+    <source media="(max-width: 639px), (min-width: 768px) and (max-width: 999px)" srcset="assets/lifestash-stack-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/lifestash-row-dark.svg" width="50%">
+    <img src="assets/lifestash-row-light.svg" width="50%" alt="LifeStash — A household dashboard for vehicle maintenance, finances and fitness, with reminders built in. React · TypeScript · Hono · Cloudflare. View repository."></picture></a>
 </p>
 
 <a href="https://www.linkedin.com/in/jovan-veljanoski-6b7310211/"><img src="assets/linkedin.svg" width="192" alt="Connect on LinkedIn"></a>
