@@ -7,7 +7,7 @@
 </picture>
 </p>
 
-I’m Jovan, a full-stack software engineer based in Ohrid, North Macedonia. Since 2024, I’ve been building web and mobile applications across a wide range of industries, including finance, logistics, events and sports technology.
+Hey my name is Jovan, I am a full-stack software engineer based in Ohrid, North Macedonia. Since 2024, I’ve been building web and mobile applications across a wide range of industries, including finance, logistics, events and sports technology.
 
 I enjoy owning a feature from the first sketch to the production release. That usually means working on the interface, the API and the data behind both.
 
@@ -69,7 +69,7 @@ I enjoy owning a feature from the first sketch to the production release. That u
 
 ### Personal projects
 
-Most of my professional work is private. These are two projects I’ve built on my own in my free time.
+Most of my professional work is private. These are two projects I’ve built on my own in my free time to test out different technologies or ideas that I've got besides work.
 
 <p align="center">
   <a href="https://github.com/JokelinoDevelop/roadvant-portfolio"><picture>
